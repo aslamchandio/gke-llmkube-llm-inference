@@ -1,0 +1,13 @@
+apiVersion: inference.llmkube.dev/v1alpha1
+kind: Model
+metadata:
+  name: gemma-3-4b
+spec:
+  source: https://huggingface.co/bartowski/google_gemma-3-4b-it-GGUF/resolve/main/google_gemma-3-4b-it-Q5_K_M.gguf
+  format: gguf
+  hardware:
+    accelerator: cpu
+  quantization: Q5_K_M
+  resources:
+    cpu: "2"
+    memory: "4Gi"

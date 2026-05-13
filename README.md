@@ -1,4 +1,4 @@
-# 🚀 Deploying Kubernetes-Native LLM Inference on GKE with LLMKube
+# 🚀 Deploying Kubernetes-Native LLM Inference on Google Kubernetes Engine (GKE) with LLMKube
 
 > Run Open-Source Large Language Models (LLMs) directly on Google Kubernetes Engine (GKE) using LLMKube with an OpenAI-Compatible API.
 
